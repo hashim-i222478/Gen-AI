@@ -1,0 +1,27 @@
+Step 7 - Data Size Experiment Results
+==================================================
+
+Experiment Configuration:
+Data Fractions Tested: 50%, 70%, 100%
+Best Hyperparameters Used:
+  batch_size: 32
+  learning_rate: 0.001
+  dropout_rate: 0.4
+  patience: 5
+  l2_reg: 0.0001
+  epochs: 40
+
+Results Summary:
+Data Percentage  Training Samples  Test Accuracy  Test Loss  Precision  Recall  AUC Score  Best Val Accuracy  Epochs Trained
+          50.0%               721         0.1419     2.4251     0.0343  0.1419     0.6994             0.1129               6
+          70.0%              1010         0.9355     0.2239     0.9368  0.9355     0.9974             0.9161              21
+         100.0%              1442         0.9194     0.2377     0.9237  0.9194     0.9961             0.9419              16
+
+Training Efficiency Analysis:
+Data Percentage  Training Samples  Test Accuracy  Epochs Trained  Accuracy per 1K Samples  Accuracy per Epoch
+          50.0%               721       0.141935               6                 0.196859            0.023656
+          70.0%              1010       0.935484              21                 0.926222            0.044547
+         100.0%              1442       0.919355              16                 0.637555            0.057460
+
+Key Insights:
+Best Performance: 70.0% data with 0.9355 accuracy

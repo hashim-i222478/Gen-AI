@@ -1,0 +1,27 @@
+Step 5 - Model Evaluation Metrics Results
+==================================================
+
+Baseline CNN Results:
+------------------------------
+Accuracy: 0.9774
+Precision (Macro): 0.9777
+Precision (Micro): 0.9774
+Recall (Macro): 0.9774
+Recall (Micro): 0.9774
+F1-Score (Macro): 0.9774
+F1-Score (Micro): 0.9774
+AUC (Macro): 0.9995
+AUC (Micro): 0.9996
+
+Per-Class Metrics:
+  Digit 0: Precision=1.0000, Recall=1.0000, F1=1.0000
+  Digit 1: Precision=0.9375, Recall=0.9677, F1=0.9524
+  Digit 2: Precision=0.9375, Recall=0.9677, F1=0.9524
+  Digit 3: Precision=1.0000, Recall=1.0000, F1=1.0000
+  Digit 4: Precision=0.9688, Recall=1.0000, F1=0.9841
+  Digit 5: Precision=1.0000, Recall=1.0000, F1=1.0000
+  Digit 6: Precision=1.0000, Recall=0.9677, F1=0.9836
+  Digit 7: Precision=0.9667, Recall=0.9355, F1=0.9508
+  Digit 8: Precision=0.9667, Recall=0.9355, F1=0.9508
+  Digit 9: Precision=1.0000, Recall=1.0000, F1=1.0000
+

@@ -1,0 +1,31 @@
+Step 2 - Dataset Preprocessing Results
+==================================================
+
+Original image shape: (100, 100, 3)
+Target image shape: (64, 64, 3)
+Pixel value range: [0.0, 1.0]
+
+Total samples: 2062
+Training samples: 1442 (69.9%)
+Validation samples: 310 (15.0%)
+Test samples: 310 (15.0%)
+
+Dataset Shapes:
+X_train: (1442, 64, 64, 3)
+X_val: (310, 64, 64, 3)
+X_test: (310, 64, 64, 3)
+y_train_int: (1442,)
+y_train_onehot: (1442, 10)
+
+Class Distribution:
+         Train  Validation  Test  Total
+Digit 0    143          31    31    205
+Digit 1    144          31    31    206
+Digit 2    144          31    31    206
+Digit 3    144          31    31    206
+Digit 4    145          31    31    207
+Digit 5    145          31    31    207
+Digit 6    145          31    31    207
+Digit 7    144          31    31    206
+Digit 8    146          31    31    208
+Digit 9    142          31    31    204

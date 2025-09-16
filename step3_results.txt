@@ -1,0 +1,5 @@
+Step 3 - Data Augmentation Results
+==================================================
+
+Augmentation Parameters:
+- Rotation: ±15°

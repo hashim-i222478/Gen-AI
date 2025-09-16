@@ -1,0 +1,30 @@
+Step 4 - Baseline CNN Model Results
+==================================================
+
+Model Architecture Summary:
+  Total Parameters: 982,090
+  Trainable Parameters: 981,130
+  Non-trainable Parameters: 960
+  Model Size: 3.75 MB
+  Input Shape: (None, 64, 64, 3)
+  Output Shape: (None, 10)
+
+Training Configuration:
+  Optimizer: Adam (lr=0.001)
+  Loss Function: Categorical Crossentropy
+  Batch Size: 32
+  Epochs: 20 (with early stopping)
+  Callbacks: EarlyStopping, ReduceLROnPlateau
+
+Final Results:
+  Training Loss: 0.0027
+  Training Accuracy: 1.0000
+  Validation Loss: 0.0921
+  Validation Accuracy: 0.9742
+  Test Loss: 0.0882
+  Test Accuracy: 0.9774
+
+Training History Summary:
+  Best Validation Accuracy: 0.9742
+  Best Validation Loss: 0.0822
+  Total Epochs Trained: 20
